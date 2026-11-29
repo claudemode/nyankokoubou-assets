@@ -1,8 +1,8 @@
 # nyankokoubou-assets
 
-「にゃんこ工房」 https://nyankokoubou.blogspot.com/ のプログラムが使う部品を置く場所です。
+「NYANOVA（ニャノヴァ）」 https://nyankokoubou.blogspot.com/ のプログラムが使う部品を置く場所です。
 
-Files used by the programs on https://nyankokoubou.blogspot.com/ .
+Files used by NYANOVA, the site at https://nyankokoubou.blogspot.com/ .
 
 ## yamnet/
 
