@@ -21,6 +21,14 @@ A copy of **YAMNet** (Google's audio event classifier) in TensorFlow.js format. 
 - The workflow `.github/workflows/fetch-yamnet.yml` downloaded the files from the source above and verified their SHA-256 checksums before committing them.
 - 確かめた値は [`yamnet/SHA256SUMS`](yamnet/SHA256SUMS) にあります。 / The checksums are in `yamnet/SHA256SUMS`.
 
+## images/ — ロゴとファビコン / Logo and favicon
+
+「NYANOVA」のロゴとファビコンです。**このフォルダーの画像は、Apache License 2.0 の対象ではありません。自由に使ってよいものではありません。** 許可のない転載・加工・再配布を禁止します。
+
+The logo and favicon of NYANOVA. **The images in this folder are NOT covered by the Apache License 2.0 and are not free to use.** Copying, modifying or redistributing them without permission is prohibited.
+
+© 2026 加藤竹志（Takeshi Kato） All rights reserved.
+
 ## 使い方 / Usage
 
 ```js
